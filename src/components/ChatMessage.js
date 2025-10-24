@@ -22,7 +22,7 @@ const ChatMessage = ({message, sender}) => {
   );
 
   return (
-    <div>
+    <div className='text-orange-900'>
       {chatMessageRobot}
       {message}
       {chatMessageUser}

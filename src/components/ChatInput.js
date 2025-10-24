@@ -30,13 +30,18 @@ const ChatInput = ({newChatMessages, setNewChatMessages}) => {
   }
 
   return (
-    <div>
+    <div className='flex gap-7'>
       <input
         onChange={saveInputText}
         value={inputText}
         placeholder='Send a message!'
+        className="placeholder:italic placeholder:text-blue-800 p-2 border border-red-600 radius rounded-xl"
+
+                
       />
-      <button onClick={sendMessage}>Send</button>
+      <button onClick={sendMessage}
+      className="bg-green-700 text-white rounded-xl"
+      >Send</button>
     </div>
   );
 }

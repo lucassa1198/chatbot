@@ -7,11 +7,11 @@ const App = () => {
 
   return (
     <>
-      <ChatInput
+      <ChatInput 
         newChatMessages={newChatMessages}
         setNewChatMessages={setNewChatMessages}
       />
-      <ChatMessages
+      <ChatMessages 
         newChatMessages={newChatMessages}
       />
     </>

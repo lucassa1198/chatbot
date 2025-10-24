@@ -13,6 +13,7 @@ const ChatMessages = ({newChatMessages}) => {
 
   return (
     <>
+    <div className=''></div> 
       {chatMessageComponent}
     </>
   );
